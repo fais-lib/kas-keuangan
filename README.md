@@ -1,4 +1,4 @@
-![contoh](assets/Screenshot 2026-12-31 161633.png)
+![contoh](/assets/Screenshot 2026-12-31 161633.png)
 
 # KasKu Pro — Aplikasi Pembukuan & Arus Kas Real-Time
 
