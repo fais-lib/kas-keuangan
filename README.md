@@ -1,3 +1,5 @@
+![contoh](assets/Screenshot 2026-12-31 161633.png)
+
 # KasKu Pro — Aplikasi Pembukuan & Arus Kas Real-Time
 
 **KasKu Pro** adalah aplikasi web manajemen keuangan dan pencatatan arus kas (pemasukan & pengeluaran) berbasis **PHP Native (MySQLi)**, **MySQL/MariaDB**, **JavaScript (Fetch API)**, dan **Tailwind CSS v4 CLI**.
