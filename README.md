@@ -1,4 +1,4 @@
-![contoh](/assets/Screenshot 2026-12-31 161633.png)
+![contoh](https://github.com/fais-lib/kas-keuangan/blob/main/assets/Screenshot%202026-12-31%20161633.png)
 
 # KasKu Pro — Aplikasi Pembukuan & Arus Kas Real-Time
 
